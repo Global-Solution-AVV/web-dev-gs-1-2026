@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IceTrack — Monitoramento de Geleiras via Dados Satelitais</title>
+    <meta
+      name="description"
+      content="IceTrack: plataforma de monitoramento e projeção do degelo glacial via dados satelitais do NSIDC, NASA e Copernicus. FIAP Global Solution 2026."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="src/css/reset.css" />
+    <link rel="stylesheet" href="src/css/style.css" />
+  </head>
+  <body>
+    <!-- ══ NAVBAR ══════════════════════════════════════════════════ -->
+    <nav class="navbar" aria-label="Navegação principal">
+      <div class="nav-inner">
+        <a href="#hero" class="nav-logo" aria-label="IceTrack — página inicial">
+          <img
+            src="src/images/logo-mark.svg"
+            alt="Logotipo IceTrack — círculo com gelo polar"
+            class="nav-logo-img"
+          />
+          IceTrack
+        </a>
+        <ul class="nav-links" role="list">
+          <li><a href="#problema" class="nav-link">Problema</a></li>
+          <li><a href="#tecnologia" class="nav-link">Tecnologia</a></li>
+          <li><a href="#objetivos" class="nav-link">Objetivos</a></li>
+          <li><a href="#publico" class="nav-link">Público-alvo</a></li>
+          <li><a href="#beneficios" class="nav-link">Benefícios</a></li>
+          <li><a href="#aplicacao" class="nav-link">Aplicação</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- ══ HERO ════════════════════════════════════════════════════ -->
+    <header class="hero" id="hero">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <h1 class="hero-title">IceTrack</h1>
+          <p class="hero-subtitle">
+            Monitoramento de geleiras via dados satelitais
+          </p>
+          <p class="hero-description">
+            Dados reais de satélites transformados em visualizações acessíveis
+            para pesquisadores, jornalistas e organizações governamentais.
+          </p>
+          <a href="#problema" class="hero-cta">
+            Entender o Problema
+            <svg
+              class="hero-cta-arrow"
+              viewBox="0 0 20 20"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M4 10h12M11 5l5 5-5 5"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-orbit"><div class="hero-orbit-dot"></div></div>
+          <img
+            src="src/images/arctic-globe.svg"
+            alt="Visualização do globo polar com extensão do gelo ártico e órbita de satélite"
+            class="hero-globe"
+          />
+        </div>
+      </div>
+    </header>
+
+    <!-- ══ SEÇÃO 1 — PROBLEMA ═══════════════════════════════════════ -->
+    <section
+      class="section section--dark"
+      id="problema"
+      aria-labelledby="titulo-problema"
+    >
+      <div class="section-inner container">
+        <header class="section-header">
+          <span class="section-num" aria-hidden="true">01</span>
+          <div>
+            <h2 class="section-title" id="titulo-problema">Problema</h2>
+            <span class="section-title-line" aria-hidden="true"></span>
+          </div>
+        </header>
+        <div class="problema-text">
+          <p class="problema-lead">
+            A extensão do gelo ártico caiu
+            <strong>13% por década</strong> desde 1979, segundo o NSIDC.
+          </p>
+          <p class="problema-body">
+            O derretimento acelerado eleva o nível dos oceanos, ameaçando
+            cidades costeiras e ecossistemas em todo o planeta.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SEÇÃO 2 — TECNOLOGIA ══════════════════════════════════════ -->
+    <section
+      class="section section--light"
+      id="tecnologia"
+      aria-labelledby="titulo-tecnologia"
+    >
+      <div class="section-inner container">
+        <header class="section-header">
+          <span class="section-num" aria-hidden="true">02</span>
+          <div>
+            <h2 class="section-title" id="titulo-tecnologia">Tecnologia</h2>
+            <span class="section-title-line" aria-hidden="true"></span>
+          </div>
+        </header>
+        <div class="tech-grid">
+          <article class="tech-card">
+            <div class="tech-icon-wrap">
+              <img
+                src="src/images/icon-satellite.svg"
+                alt="Ícone de satélite em órbita representando as APIs de dados espaciais"
+                class="tech-icon-img"
+              />
+            </div>
+            <h3 class="tech-card-title">APIs Satelitais</h3>
+            <p class="tech-card-text">
+              NSIDC, NASA Earthdata e Copernicus fornecem dados gratuitos de
+              extensão glacial desde 1978.
+            </p>
+          </article>
+          <article class="tech-card">
+            <div class="tech-icon-wrap">
+              <img
+                src="src/images/icon-sensor.svg"
+                alt="Ícone de placa Arduino representando a estação de monitoramento de campo"
+                class="tech-icon-img"
+              />
+            </div>
+            <h3 class="tech-card-title">Estação de Campo</h3>
+            <p class="tech-card-text">
+              Equipamento com sensores DHT22 e LDR para monitorar temperatura e
+              albedo da região polar.
+            </p>
+          </article>
+          <article class="tech-card">
+            <div class="tech-icon-wrap">
+              <img
+                src="src/images/icon-code.svg"
+                alt="Ícone de código-fonte representando a modelagem matemática em Python"
+                class="tech-icon-img"
+              />
+            </div>
+            <h3 class="tech-card-title">Modelagem Python</h3>
+            <p class="tech-card-text">
+              Python processa dados de satélites para projetar tendências de
+              degelo e elevação do nível do mar até 2100.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SEÇÃO 3 — OBJETIVOS ═══════════════════════════════════════ -->
+    <section
+      class="section section--darker"
+      id="objetivos"
+      aria-labelledby="titulo-objetivos"
+    >
+      <div class="section-inner container">
+        <header class="section-header">
+          <span class="section-num" aria-hidden="true">03</span>
+          <div>
+            <h2 class="section-title" id="titulo-objetivos">Objetivos</h2>
+            <span class="section-title-line" aria-hidden="true"></span>
+          </div>
+        </header>
+        <ul class="objectives-list" role="list">
+          <li class="objective-item">
+            <div class="obj-icon-wrap">
+              <img
+                src="src/images/icon-data.svg"
+                alt="Ícone de banco de dados representando o objetivo de democratizar dados"
+                class="obj-icon-img"
+              />
+            </div>
+            <div>
+              <h3 class="obj-title">Democratizar Dados</h3>
+              <p class="obj-text">
+                Tornar dados satelitais de degelo acessíveis sem necessidade de
+                software científico especializado.
+              </p>
+            </div>
+          </li>
+          <li class="objective-item">
+            <div class="obj-icon-wrap">
+              <img
+                src="src/images/icon-chart.svg"
+                alt="Ícone de gráfico de tendência representando o objetivo de projeções compreensíveis"
+                class="obj-icon-img"
+              />
+            </div>
+            <div>
+              <h3 class="obj-title">Projeções Compreensíveis</h3>
+              <p class="obj-text">
+                Gerar visualizações claras de tendências de degelo até 2100.
+              </p>
+            </div>
+          </li>
+          <li class="objective-item">
+            <div class="obj-icon-wrap">
+              <img
+                src="src/images/icon-alert.svg"
+                alt="Ícone de alerta representando o objetivo de alertar gestores públicos"
+                class="obj-icon-img"
+              />
+            </div>
+            <div>
+              <h3 class="obj-title">Conscientização</h3>
+              <p class="obj-text">
+                Fornecer evidências científicas para conscientização sobre a
+                crise climática global e a importância da preservação dos
+                ecossistemas polares.
+              </p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ══ SEÇÃO 4 — PÚBLICO-ALVO ════════════════════════════════════ -->
+    <section
+      class="section section--light"
+      id="publico"
+      aria-labelledby="titulo-publico"
+    >
+      <div class="section-inner container">
+        <header class="section-header">
+          <span class="section-num" aria-hidden="true">04</span>
+          <div>
+            <h2 class="section-title" id="titulo-publico">Público-alvo</h2>
+            <span class="section-title-line" aria-hidden="true"></span>
+          </div>
+        </header>
+        <p class="audience-intro">
+          O IceTrack foi pensado para quatro perfis de usuários com diferentes
+          necessidades de visualização climática.
+        </p>
+        <div class="audience-grid">
+          <article class="audience-card">
+            <div class="audience-icon-wrap">
+              <img
+                src="src/images/icon-researcher.svg"
+                alt="Ícone de pesquisador com lupa representando pesquisadores climáticos"
+                class="audience-icon-img"
+              />
+            </div>
+            <h3 class="audience-title">Pesquisadores e Cientistas</h3>
+          </article>
+          <article class="audience-card">
+            <div class="audience-icon-wrap">
+              <img
+                src="src/images/icon-journalist.svg"
+                alt="Ícone de jornalista com caderno representando jornalistas científicos"
+                class="audience-icon-img"
+              />
+            </div>
+            <h3 class="audience-title">Jornalistas</h3>
+          </article>
+          <article class="audience-card">
+            <div class="audience-icon-wrap">
+              <img
+                src="src/images/icon-ong.svg"
+                alt="Ícone de folha e mãos representando ONGs ambientais"
+                class="audience-icon-img"
+              />
+            </div>
+            <h3 class="audience-title">ONGs</h3>
+          </article>
+          <article class="audience-card">
+            <div class="audience-icon-wrap">
+              <img
+                src="src/images/icon-manager.svg"
+                alt="Ícone de prédio governamental representando gestores de políticas públicas"
+                class="audience-icon-img"
+              />
+            </div>
+            <h3 class="audience-title">Organizações Governamentais</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SEÇÃO 5 — BENEFÍCIOS ══════════════════════════════════════ -->
+    <section
+      class="section section--dark"
+      id="beneficios"
+      aria-labelledby="titulo-beneficios"
+    >
+      <div class="section-inner container">
+        <header class="section-header">
+          <span class="section-num" aria-hidden="true">05</span>
+          <div>
+            <h2 class="section-title" id="titulo-beneficios">Benefícios</h2>
+            <span class="section-title-line" aria-hidden="true"></span>
+          </div>
+        </header>
+        <div class="benefits-grid">
+          <article class="benefit-card">
+            <span class="benefit-number">Dados</span>
+            <p class="benefit-text">
+              Dados históricos do Ártico e Antártico acessíveis com um único
+              clique.
+            </p>
+          </article>
+          <article class="benefit-card">
+            <span class="benefit-number">Projeções</span>
+            <p class="benefit-text">
+              Projeções de degelo geradas automaticamente com dados reais do
+              NSIDC.
+            </p>
+          </article>
+          <article class="benefit-card">
+            <span class="benefit-number">Gratuito</span>
+            <p class="benefit-text">
+              Acesso gratuito e sem dependência de software científico para
+              qualquer usuário.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SEÇÃO 6 — APLICAÇÃO ═══════════════════════════════════════ -->
+    <section
+      class="section section--light"
+      id="aplicacao"
+      aria-labelledby="titulo-aplicacao"
+    >
+      <div class="section-inner container">
+        <header class="section-header">
+          <span class="section-num" aria-hidden="true">06</span>
+          <div>
+            <h2 class="section-title" id="titulo-aplicacao">
+              Aplicação no dia a dia
+            </h2>
+            <span class="section-title-line" aria-hidden="true"></span>
+          </div>
+        </header>
+        <div class="use-cases">
+          <article class="use-case">
+            <div class="use-case-header">
+              <div class="use-icon-wrap">
+                <img
+                  src="src/images/icon-researcher.svg"
+                  alt="Ícone de pesquisador representando o caso de uso acadêmico"
+                  class="use-icon-img"
+                />
+              </div>
+              <h3 class="use-case-role">Pesquisadores</h3>
+            </div>
+            <p class="use-case-body">
+              Extrai séries históricas do NSIDC para embasar artigos científicos
+              com dados satelitais reais.
+            </p>
+            <p class="use-case-quote">
+              "Dados de 45 anos em segundos, sem processar imagens brutas."
+            </p>
+          </article>
+          <article class="use-case">
+            <div class="use-case-header">
+              <div class="use-icon-wrap">
+                <img
+                  src="src/images/icon-journalist.svg"
+                  alt="Ícone de jornalista representando o caso de uso em comunicação"
+                  class="use-icon-img"
+                />
+              </div>
+              <h3 class="use-case-role">Jornalistas</h3>
+            </div>
+            <p class="use-case-body">
+              Gera visualizações claras e impactantes para reportagens sobre a
+              crise climática global.
+            </p>
+            <p class="use-case-quote">"Gráficos prontos para publicação."</p>
+          </article>
+          <article class="use-case">
+            <div class="use-case-header">
+              <div class="use-icon-wrap">
+                <img
+                  src="src/images/icon-manager.svg"
+                  alt="Ícone de prefeito representando o caso de uso em gestão pública"
+                  class="use-icon-img"
+                />
+              </div>
+              <h3 class="use-case-role">Governos</h3>
+            </div>
+            <p class="use-case-body">
+              Consulta projeções de elevação do mar para planejar adaptações
+              urbanas costeiras e políticas públicas.
+            </p>
+            <p class="use-case-quote">
+              "Evidência científica direta para políticas públicas."
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ FOOTER ══════════════════════════════════════════════════ -->
+    <footer class="footer" aria-label="Rodapé">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo-wrap">
+            <img
+              src="src/images/logo-mark.svg"
+              alt="Logotipo IceTrack"
+              class="footer-logo-img"
+            />
+            <span class="footer-logo-name">IceTrack</span>
+          </div>
+          <p class="footer-tagline">
+            Plataforma de monitoramento e projeção do degelo glacial via dados
+            satelitais públicos.
+          </p>
+        </div>
+        <nav class="footer-col" aria-label="Fontes de dados">
+          <h4 class="footer-col-title">Dados &amp; Fontes</h4>
+          <ul class="footer-list" role="list">
+            <li>
+              <a href="https://nsidc.org/data/g02135" class="footer-list-link"
+                >NSIDC Sea Ice Index</a
+              >
+            </li>
+            <li>
+              <a href="https://earthdata.nasa.gov" class="footer-list-link"
+                >NASA Earthdata</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://cds.climate.copernicus.eu"
+                class="footer-list-link"
+                >Copernicus Climate Data Store</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Equipe</h4>
+          <ul class="footer-list" role="list">
+            <li>Artur Fabi Brandi RM570258</li>
+            <li>Victor Bertacchini De Godoy RM571452</li>
+            <li>Victor Lula Heineken Rodrigues RM570782</li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
