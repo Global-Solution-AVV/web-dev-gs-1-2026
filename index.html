@@ -36,6 +36,7 @@
           <li><a href="#publico" class="nav-link">Público-alvo</a></li>
           <li><a href="#beneficios" class="nav-link">Benefícios</a></li>
           <li><a href="#aplicacao" class="nav-link">Aplicação</a></li>
+          <li><a href="#quiz" class="nav-link">Quiz</a></li>
         </ul>
       </div>
     </nav>
@@ -415,6 +416,73 @@
       </div>
     </section>
 
+    <!-- ══ SEÇÃO 7 — QUIZ ════════════════════════════════════════ -->
+    <section
+      class="section section--darker"
+      id="quiz"
+      aria-labelledby="titulo-quiz"
+    >
+      <div class="section-inner container">
+        <header class="section-header">
+          <span class="section-num" aria-hidden="true">07</span>
+          <div>
+            <h2 class="section-title" id="titulo-quiz">Quiz</h2>
+            <span class="section-title-line" aria-hidden="true"></span>
+          </div>
+        </header>
+
+        <div class="quiz-container" id="quiz-container">
+
+          <!-- Tela inicial -->
+          <div class="quiz-start" id="quiz-start">
+            <p class="quiz-intro">
+              Teste seus conhecimentos sobre mudanças climáticas, monitoramento
+              glacial e a missão do IceTrack.
+            </p>
+            <p class="quiz-intro quiz-intro--sub">10 perguntas · múltipla escolha</p>
+            <button class="quiz-btn quiz-btn--primary" id="quiz-start-btn">
+              Iniciar Quiz
+            </button>
+          </div>
+
+          <!-- Tela de pergunta -->
+          <div class="quiz-question" id="quiz-question" hidden>
+            <div class="quiz-progress" aria-hidden="true">
+              <div class="quiz-progress-bar" id="quiz-progress-bar"></div>
+            </div>
+            <p class="quiz-counter" id="quiz-counter" aria-live="polite"></p>
+            <h3 class="quiz-question-text" id="quiz-question-text"></h3>
+            <ul
+              class="quiz-options"
+              id="quiz-options"
+              role="list"
+              aria-label="Opções de resposta"
+            ></ul>
+            <div class="quiz-next-wrap">
+              <button
+                class="quiz-btn quiz-btn--next"
+                id="quiz-next-btn"
+                hidden
+              >
+                Próxima Pergunta
+              </button>
+            </div>
+          </div>
+
+          <!-- Tela de resultado -->
+          <div class="quiz-result" id="quiz-result" hidden>
+            <div class="quiz-score-circle" id="quiz-score-circle" aria-live="polite"></div>
+            <h3 class="quiz-result-title" id="quiz-result-title"></h3>
+            <p class="quiz-result-text" id="quiz-result-text"></p>
+            <button class="quiz-btn quiz-btn--primary" id="quiz-restart-btn">
+              Tentar Novamente
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
     <!-- ══ FOOTER ══════════════════════════════════════════════════ -->
     <footer class="footer" aria-label="Rodapé">
       <div class="footer-inner">
@@ -464,5 +532,6 @@
         </div>
       </div>
     </footer>
+    <script src="src/js/quiz.js"></script>
   </body>
 </html>
