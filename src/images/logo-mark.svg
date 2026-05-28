@@ -1,0 +1,19 @@
+<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- outer orbit ring -->
+  <circle cx="32" cy="32" r="30" stroke="#48cae4" stroke-width="1.5" stroke-dasharray="5 3" opacity="0.5"/>
+  <!-- globe circle -->
+  <circle cx="32" cy="32" r="20" fill="#0077b6" opacity="0.25"/>
+  <circle cx="32" cy="32" r="20" stroke="#00b4d8" stroke-width="1.5"/>
+  <!-- north pole ice cap -->
+  <path d="M22 18 Q32 12 42 18 Q38 24 32 24 Q26 24 22 18Z" fill="#caf0f8" opacity="0.9"/>
+  <!-- south pole ice cap -->
+  <path d="M22 46 Q32 52 42 46 Q38 40 32 40 Q26 40 22 46Z" fill="#caf0f8" opacity="0.8"/>
+  <!-- latitude lines -->
+  <path d="M13 32 Q32 26 51 32" stroke="#48cae4" stroke-width="1" opacity="0.4"/>
+  <path d="M14 38 Q32 32 50 38" stroke="#48cae4" stroke-width="1" opacity="0.3"/>
+  <!-- orbit dot -->
+  <circle cx="62" cy="32" r="4" fill="#48cae4"/>
+  <circle cx="62" cy="32" r="6" stroke="#48cae4" stroke-width="1" opacity="0.4"/>
+  <!-- snowflake center -->
+  <circle cx="32" cy="32" r="3" fill="#ffffff"/>
+</svg>
