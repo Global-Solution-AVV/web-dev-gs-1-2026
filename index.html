@@ -487,6 +487,91 @@
         </div>
       </div>
     </section>
+    <!-- ══ SEÇÃO 8 — CONTATO ═══════════════════════════════════════ -->
+<section
+  class="section section--light"
+  id="contato"
+  aria-labelledby="titulo-contato"
+>
+  <div class="section-inner container">
+
+    <header class="section-header">
+      <span class="section-num" aria-hidden="true">08</span>
+      <div>
+        <h2 class="section-title" id="titulo-contato">
+          Contato para Pesquisadores
+        </h2>
+        <span class="section-title-line" aria-hidden="true"></span>
+      </div>
+    </header>
+
+    <p class="audience-intro">
+      Interessado em utilizar os dados do IceTrack em pesquisas acadêmicas?
+      Entre em contato conosco.
+    </p>
+
+    <form id="formPesquisa" class="contact-form">
+
+      <div class="form-group">
+        <label for="nome">Nome Completo</label>
+        <input
+          type="text"
+          id="nome"
+          placeholder="Digite seu nome completo"
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="email">E-mail Institucional</label>
+        <input
+          type="email"
+          id="email"
+          placeholder="rm123456@fiap.com.br"
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="area">Área de Pesquisa</label>
+
+        <select id="area">
+          <option value="">Selecione uma área</option>
+          <option value="climatologia">Climatologia</option>
+          <option value="oceanografia">Oceanografia</option>
+          <option value="geologia">Geologia</option>
+          <option value="dados">Ciência de Dados</option>
+          <option value="engenharia-software">Engenharia de Software</option>
+          <option value="sustentabilidade">Sustentabilidade</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="mensagem">Mensagem</label>
+
+        <textarea
+          id="mensagem"
+          rows="6"
+          placeholder="Descreva seu interesse na plataforma IceTrack..."
+        ></textarea>
+      </div>
+
+      <button
+        type="submit"
+        class="quiz-btn quiz-btn--primary"
+      >
+        Enviar Solicitação
+      </button>
+
+    </form>
+
+  </div>
+</section>
+      </button>
+
+    </form>
+
+  </div>
+</section>
+
 
     <!-- ══ FOOTER ══════════════════════════════════════════════════ -->
     <footer class="footer" aria-label="Rodapé">
@@ -539,5 +624,6 @@
     </footer>
     <script src="src/js/quiz.js"></script>
     <script src="src/js/theme.js"></script>
+    <script src="src/js/form.js"></script>
   </body>
 </html>
