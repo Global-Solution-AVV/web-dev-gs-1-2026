@@ -36,3 +36,42 @@ Implementar a feature de troca de tema com 3 opções: claro (branco/azul), escu
 
 **O que foi alterado ou rejeitado e o motivo:**
 Nenhuma parte foi rejeitada. A solução foi aceita integralmente e integrada ao projeto pois a IA conseguiu implementar a logica de troca de tema e persistencia da escolha no localStorage.
+
+---
+
+## Interação 3 — Apoio para criação do slideshow
+
+**Pergunta feita para a IA:**
+Onde eu poderia colocar um slideshow com 3 imagens relacionadas ao tema do projeto IceTrack e quais imagens fariam sentido utilizar?
+
+**Resposta da IA usada como ajuda:**
+A IA sugeriu inserir o slideshow logo após a seção “Problema” e antes da seção “Tecnologia”, pois primeiro o usuário entende a gravidade do degelo e depois visualiza imagens reais relacionadas ao tema antes de conhecer a solução técnica. Também sugeriu usar imagens de fontes oficiais, como NASA Earth Observatory e NASA Operation IceBridge, relacionadas ao Ártico, ao recuo de geleiras e ao monitoramento por satélites/aeronaves.
+
+**Como a sugestão foi utilizada no projeto:**
+A sugestão serviu como apoio para escolher a posição da nova seção “Degelo visto do espaço” e selecionar imagens coerentes com o tema. A implementação final foi adaptada ao layout, às cores e à estrutura já existentes no projeto.
+
+---
+
+## Interação 4 — Apoio para ajuste de legibilidade no slideshow
+
+**Pergunta feita para a IA:**
+Como ajustar as cores dos textos sobre as imagens do slideshow para que eles fiquem visíveis nos modos claro, escuro e alto contraste?
+
+**Resposta da IA usada como ajuda:**
+A IA indicou que os textos da legenda não deveriam depender diretamente das cores gerais do tema, porque no modo claro algumas variáveis ficavam escuras mesmo com o texto sobre uma imagem escurecida. A sugestão foi criar cores próprias para o slideshow, reforçar o overlay sobre as imagens e definir ajustes específicos para os modos claro e alto contraste.
+
+**Como a sugestão foi utilizada no projeto:**
+A resposta foi usada como orientação para melhorar o contraste das legendas, títulos, botões e indicadores do slideshow em todos os temas disponíveis.
+
+---
+
+## Interação 5 — Apoio com base de código para a funcionalidade
+
+**Pergunta feita para a IA:**
+Você pode gerar uma base de código em HTML, CSS e JavaScript para adicionar um slideshow com 3 imagens ao projeto, seguindo o tema visual do IceTrack?
+
+**Resposta da IA usada como ajuda:**
+A IA retornou uma base inicial contendo uma seção HTML para o slideshow, estilos CSS para posicionamento das imagens, legendas, botões e indicadores, além de um JavaScript para alternar entre os slides.
+
+**Como a sugestão foi utilizada no projeto:**
+A base de código gerada pela IA foi revisada antes de ser integrada. Durante a revisão, foram feitas alterações pontuais para adequar o slideshow ao layout do projeto, ajustar a escolha das imagens, melhorar a legibilidade dos textos nos diferentes modos de tema e manter consistência com a estrutura já existente.

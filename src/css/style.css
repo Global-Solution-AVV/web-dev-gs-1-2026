@@ -74,6 +74,15 @@
 
   /* Layout */
   --max-w: 1200px;
+
+  /* Slideshow overlay */
+  --slide-overlay-start: rgba(3, 13, 26, 0.9);
+  --slide-overlay-mid: rgba(3, 13, 26, 0.58);
+  --slide-overlay-end: rgba(3, 13, 26, 0.08);
+  --slide-overlay-bottom: rgba(3, 13, 26, 0.68);
+  --slide-caption-text: #f7fcff;
+  --slide-caption-muted: #d7edf7;
+  --slide-caption-accent: #7ee7ff;
 }
 
 /* ── BASE ───────────────────────────────────────────────────── */
@@ -487,8 +496,159 @@ body {
   line-height: 1.7;
 }
 
+/* ── SECTION 2 – GALERIA ────────────────────────────────────── */
+.slideshow {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-6);
+}
 
-/* ── SECTION 2 – TECNOLOGIA ─────────────────────────────────── */
+.slideshow-stage {
+  position: relative;
+  min-height: 520px;
+  overflow: hidden;
+  border: 1px solid var(--clr-border-dark);
+  border-radius: var(--radius-xl);
+  background-color: var(--clr-card-dark);
+  box-shadow: var(--shadow-lg);
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity var(--tr-slow),
+    visibility var(--tr-slow);
+}
+
+.slide--active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.slide-img {
+  width: 100%;
+  height: 100%;
+  min-height: 520px;
+  object-fit: cover;
+  display: block;
+  filter: saturate(0.95) contrast(1.08);
+}
+
+.slide::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      var(--slide-overlay-start) 0%,
+      var(--slide-overlay-mid) 42%,
+      var(--slide-overlay-end) 100%
+    ),
+    linear-gradient(
+      0deg,
+      var(--slide-overlay-bottom) 0%,
+      rgba(3, 13, 26, 0) 55%
+    );
+  pointer-events: none;
+}
+
+.slide-caption {
+  position: absolute;
+  left: var(--sp-10);
+  bottom: var(--sp-10);
+  z-index: 1;
+  max-width: 460px;
+  color: var(--slide-caption-muted);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.75);
+}
+
+.slide-kicker {
+  display: block;
+  margin-bottom: var(--sp-3);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--slide-caption-accent);
+}
+
+.slide-caption strong {
+  display: block;
+  margin-bottom: var(--sp-3);
+  font-family: var(--ff-heading);
+  font-size: var(--fs-2xl);
+  line-height: 1.08;
+  color: var(--slide-caption-text);
+}
+
+.slide-caption {
+  font-size: var(--fs-base);
+  line-height: 1.65;
+}
+
+.slideshow-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-5);
+}
+
+.slideshow-btn,
+.slideshow-dot {
+  border: 1px solid var(--clr-border-dark);
+  background-color: var(--clr-card-dark);
+  color: var(--clr-text-on-dark);
+  cursor: pointer;
+  transition:
+    background-color var(--tr-fast),
+    border-color var(--tr-fast),
+    transform var(--tr-fast);
+}
+
+.slideshow-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font-size: var(--fs-xl);
+  line-height: 1;
+}
+
+.slideshow-btn:hover,
+.slideshow-btn:focus-visible {
+  background-color: var(--clr-card-hover);
+  border-color: rgba(72, 202, 228, 0.48);
+  transform: translateY(-2px);
+  outline: none;
+}
+
+.slideshow-dots {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+}
+
+.slideshow-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  padding: 0;
+}
+
+.slideshow-dot--active,
+.slideshow-dot:hover,
+.slideshow-dot:focus-visible {
+  background-color: var(--clr-accent);
+  border-color: var(--clr-accent);
+  box-shadow: 0 0 16px rgba(72, 202, 228, 0.55);
+  outline: none;
+}
+
+
+/* ── SECTION 3 – TECNOLOGIA ─────────────────────────────────── */
 .tech-grid {
   display: flex;
   gap: var(--sp-6);
@@ -1288,6 +1448,13 @@ html[data-theme="light"] {
   --clr-card-hover: rgba(0, 119, 182, 0.1);
   --shadow-glow: 0 0 32px rgba(0, 119, 182, 0.2);
   --shadow-glow2: 0 0 60px rgba(0, 119, 182, 0.35);
+  --slide-overlay-start: rgba(2, 18, 34, 0.92);
+  --slide-overlay-mid: rgba(2, 18, 34, 0.62);
+  --slide-overlay-end: rgba(2, 18, 34, 0.1);
+  --slide-overlay-bottom: rgba(2, 18, 34, 0.72);
+  --slide-caption-text: #ffffff;
+  --slide-caption-muted: #e8f7ff;
+  --slide-caption-accent: #8be9ff;
 }
 
 html[data-theme="light"] .navbar {
@@ -1368,6 +1535,27 @@ html[data-theme="light"] .section--darker .section-title {
 
 html[data-theme="light"] .section-title-line {
   background: linear-gradient(90deg, var(--clr-primary), transparent);
+}
+
+html[data-theme="light"] .slideshow-btn,
+html[data-theme="light"] .slideshow-dot {
+  color: var(--clr-text-on-light);
+  background-color: rgba(255, 255, 255, 0.86);
+  border-color: rgba(0, 119, 182, 0.24);
+}
+
+html[data-theme="light"] .slideshow-btn:hover,
+html[data-theme="light"] .slideshow-btn:focus-visible {
+  background-color: var(--clr-white);
+  border-color: var(--clr-primary);
+}
+
+html[data-theme="light"] .slideshow-dot--active,
+html[data-theme="light"] .slideshow-dot:hover,
+html[data-theme="light"] .slideshow-dot:focus-visible {
+  background-color: var(--clr-primary);
+  border-color: var(--clr-primary);
+  box-shadow: 0 0 14px rgba(0, 119, 182, 0.4);
 }
 
 html[data-theme="light"] .benefit-card {
@@ -1490,6 +1678,13 @@ html[data-theme="high-contrast"] {
   --clr-card-hover: rgba(0, 255, 255, 0.1);
   --shadow-glow: 0 0 32px rgba(0, 255, 255, 0.4);
   --shadow-glow2: 0 0 60px rgba(0, 255, 255, 0.6);
+  --slide-overlay-start: rgba(0, 0, 0, 0.96);
+  --slide-overlay-mid: rgba(0, 0, 0, 0.76);
+  --slide-overlay-end: rgba(0, 0, 0, 0.22);
+  --slide-overlay-bottom: rgba(0, 0, 0, 0.9);
+  --slide-caption-text: #ffffff;
+  --slide-caption-muted: #ffffff;
+  --slide-caption-accent: #00ffff;
 }
 
 html[data-theme="high-contrast"] .navbar {
@@ -1526,6 +1721,27 @@ html[data-theme="high-contrast"] .hero-orbit-dot {
 
 html[data-theme="high-contrast"] .section--light {
   background-color: var(--clr-light-bg);
+}
+
+html[data-theme="high-contrast"] .slide-caption {
+  text-shadow:
+    0 2px 0 #000000,
+    0 0 14px #000000;
+}
+
+html[data-theme="high-contrast"] .slideshow-btn,
+html[data-theme="high-contrast"] .slideshow-dot {
+  color: #ffffff;
+  background-color: #000000;
+  border-color: var(--clr-accent);
+}
+
+html[data-theme="high-contrast"] .slideshow-dot--active,
+html[data-theme="high-contrast"] .slideshow-dot:hover,
+html[data-theme="high-contrast"] .slideshow-dot:focus-visible {
+  background-color: var(--clr-accent);
+  border-color: var(--clr-accent);
+  box-shadow: 0 0 0 3px #000000, 0 0 0 5px var(--clr-accent);
 }
 
 html[data-theme="high-contrast"] .tech-card:hover {
@@ -1606,6 +1822,10 @@ a:focus-visible {
     margin-right: auto;
   }
 
+  .slideshow-stage,
+  .slide-img {
+    min-height: 460px;
+  }
 
   .audience-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -1647,6 +1867,22 @@ a:focus-visible {
     height: 260px;
   }
 
+  .slideshow-stage,
+  .slide-img {
+    min-height: 420px;
+  }
+
+  .slide-caption {
+    left: var(--sp-6);
+    right: var(--sp-6);
+    bottom: var(--sp-6);
+    max-width: none;
+  }
+
+  .slide-caption strong {
+    font-size: var(--fs-xl);
+  }
+
   .tech-grid {
     flex-direction: column;
   }
@@ -1671,6 +1907,25 @@ a:focus-visible {
 }
 
 @media (max-width: 480px) {
+  .slideshow-stage,
+  .slide-img {
+    min-height: 380px;
+  }
+
+  .slide::after {
+    background:
+      linear-gradient(
+        0deg,
+        rgba(3, 13, 26, 0.9) 0%,
+        rgba(3, 13, 26, 0.55) 56%,
+        rgba(3, 13, 26, 0.1) 100%
+      );
+  }
+
+  .slideshow-controls {
+    gap: var(--sp-3);
+  }
+
   .audience-grid {
     grid-template-columns: 1fr;
   }
